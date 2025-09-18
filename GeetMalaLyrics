@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="GeetMalaLyrics - Hindi song lyrics with easy English interface." />
+  <title>GeetMalaLyrics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>GeetMalaLyrics</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="lyrics/song1.html">Teri Meri Kahani</a> |
+      <a href="lyrics/song2.html">Dil Ki Dastaan</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome to GeetMalaLyrics</h2>
+      <p>Your destination for Hindi song lyrics with English interface.</p>
+    </section>
+
+    <section>
+      <h3>Latest Songs</h3>
+      <ul>
+        <li><a href="lyrics/song1.html">Teri Meri Kahani</a></li>
+        <li><a href="lyrics/song2.html">Dil Ki Dastaan</a></li>
+      </ul>
+    </section>
+
+    <!-- Google Adsense placeholder -->
+    <section class="adsense">
+      <!-- Insert your AdSense code here -->
+      <p>[Ad Placeholder]</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>Contact us at geetmalalyrics@example.com</p>
+    <p>&copy; 2025 GeetMalaLyrics</p>
+  </footer>
+</body>
+</html>
